@@ -2,6 +2,8 @@
 
 A high-performance, full-stack **Learning Management System (LMS)** engineered with Next.js 14 App Router, TypeScript, Prisma ORM, and PostgreSQL.
 
+**Live demo:** https://lms-miniproject.vercel.app
+
 ---
 
 ## 🌟 Capabilities & Features
